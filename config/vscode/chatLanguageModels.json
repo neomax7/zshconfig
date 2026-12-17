@@ -33,7 +33,7 @@
         "contextWindow": 1048576
       },
       {
-        "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+        "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
         "name": "deepseek-v4.1-flash",
         "url": "https://api.cloudflare.com/client/v4/accounts/9ea1298a8431d6f5f9a83dacc15a288e/ai/v1",
         "toolCalling": true,
